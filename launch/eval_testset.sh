@@ -1,0 +1,1 @@
+python3 scripts/compare_cxr_radiomics_heatmap_testset.py --max-pairs 5
